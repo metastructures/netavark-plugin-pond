@@ -1,0 +1,12 @@
+# Unmaintained-crate warnings (no CVE) pulled in only via the netavark crate,
+# which is pinned by Yocto scarthgap. Still present in netavark 2.1.0, so a
+# netavark bump alone will not clear them. Revisit when netavark drops them
+# or when we stop depending on the netavark crate.
+[advisories]
+ignore = [
+    "RUSTSEC-2024-0436", # paste: netavark -> netlink-packet-core 0.8 (#11)
+    "RUSTSEC-2026-0543", # chrono: netavark build-dependency only (#57)
+    "RUSTSEC-2026-0370", # zvariant: netavark -> zbus 5 (#41)
+    "RUSTSEC-2026-0371", # zbus_names: netavark -> zbus 5 (#40)
+    "RUSTSEC-2026-0372", # zvariant_derive: netavark -> zbus 5 (#42)
+]
