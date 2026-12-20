@@ -1164,7 +1164,7 @@ dependencies = [
  "libc",
  "log",
  "mozim",
- "netlink-packet-core",
+ "netlink-packet-core 0.8.2",
  "netlink-packet-route",
  "netlink-sys",
  "nftables",
@@ -1190,7 +1190,7 @@ dependencies = [
  "crc32fast",
  "ipnet",
  "netavark",
- "netlink-packet-core",
+ "netlink-packet-core 1.0.0",
  "netlink-packet-route",
  "netlink-sys",
  "nix 0.31.3",
@@ -1208,6 +1208,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "netlink-packet-core"
+version = "1.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ed43a416493213560edf1239143c2c03aa61cb9e0dcbeacd5675057a37b69093"
+
+[[package]]
 name = "netlink-packet-route"
 version = "0.25.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1216,7 +1222,7 @@ dependencies = [
  "bitflags 2.13.2",
  "libc",
  "log",
- "netlink-packet-core",
+ "netlink-packet-core 0.8.2",
 ]
 
 [[package]]
@@ -1229,7 +1235,7 @@ dependencies = [
  "futures-channel",
  "futures-util",
  "log",
- "netlink-packet-core",
+ "netlink-packet-core 0.8.2",
  "netlink-sys",
  "thiserror 2.0.21",
 ]
@@ -1713,7 +1719,7 @@ checksum = "08fd15aa4c64c34d0b3178e45ec6dad313a9f02b193376d501668a7950264bb7"
 dependencies = [
  "futures",
  "log",
- "netlink-packet-core",
+ "netlink-packet-core 0.8.2",
  "netlink-packet-route",
  "netlink-proto",
  "netlink-sys",
